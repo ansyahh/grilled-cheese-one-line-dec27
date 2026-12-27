@@ -7,8 +7,9 @@
 Entry for the make.fun bounty "One-Line Recipe for the Perfect Grilled
 Cheese Sandwich". `main.ts` (Node 22, standard library only) validates
 one cookable sentence — sourdough thickness, a cheddar and mozzarella
-blend by weight, mayonnaise on the outside, low heat with minutes per
-side, and cheese packed to the edges so it crisps lacy — writes it to
+blend by weight sandwiched between the slices, mayonnaise spread on
+the outside, medium-low heat with minutes per side until golden and
+gooey, and a short rest before cutting — writes it to
 `/output/entry.txt`, then reads it back and verifies the bytes match.
 
 Run it with:

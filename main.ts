@@ -1,7 +1,8 @@
 // One-line grilled cheese recipe entry for the make.fun bounty.
-// The whole output is a single cookable sentence: bread, cheese blend,
-// fat on the outside, low-and-slow timing, and the edge-to-edge trick
-// that crisps the escaping cheese into a lacy skirt.
+// The whole output is a single cookable sentence: sourdough thickness,
+// a weighed cheddar-mozzarella blend sandwiched between the slices,
+// mayo spread outside, medium-low timing per side, and a short rest
+// before cutting.
 
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
@@ -10,9 +11,9 @@ const OUTPUT_FILE = "/output/entry.txt";
 const MAX_CHARACTERS = 200;
 
 const sentence =
-  "Mayo thinly outside two 1.5cm sourdough slices, pack 60g grated " +
-  "sharp cheddar and 40g mozzarella to the edges, cook on low in a " +
-  "dry pan 4 minutes a side till cheese crisps lacy, rest 1 minute, cut.";
+  "Spread mayo outside two 15mm sourdough slices, sandwich 60g grated " +
+  "cheddar and 40g mozzarella, cover on medium-low heat for 4 min per " +
+  "side until golden and gooey, then rest 1 min before cutting.";
 
 function checkSentence(text: string): void {
   const characters = [...text].length;
@@ -26,7 +27,7 @@ function checkSentence(text: string): void {
     throw new Error("sentence must be trimmed and end with a period");
   }
   const periods = text.split(".").length - 1;
-  if (periods !== 1 && !text.includes("1.5cm")) {
+  if (periods !== 1) {
     throw new Error("sentence must be a single sentence");
   }
 }
